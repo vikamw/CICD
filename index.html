@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CI/CD Lab</title>
+</head>
+<body>
+    <h1 id="title">Login Form</h1>
+
+    <form>
+        <input id="username" placeholder="Username">
+        <input id="password" type="password" placeholder="Password">
+        <button id="loginBtn" type="button">Login</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+        document.getElementById("loginBtn").onclick = function () {
+            let user = document.getElementById("username").value;
+
+            if (user === "admin") {
+                document.getElementById("message").innerText = "Success";
+            } else {
+                document.getElementById("message").innerText = "Error";
+            }
+        }
+    </script>
+</body>
+</html>
